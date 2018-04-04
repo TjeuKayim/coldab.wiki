@@ -1,3 +1,5 @@
+# Coldab text
+
 Welcome to the Coldab wiki!
 
-!(Logo)[images/coldab-logo-1b.png]
+[[images/coldab-logo-1b.png|width=200px]]
