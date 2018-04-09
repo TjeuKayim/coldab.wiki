@@ -7,8 +7,8 @@ Copy it into your `config/codestyles` folder in your IntelliJ settings folder. U
 *Source: https://github.com/HPI-Information-Systems/Metanome/wiki/Installing-the-google-styleguide-settings-in-intellij-and-eclipse*
 
 ## Install Checkstyle
-`Settings > Plugins > Install Jetbrains plugins`
-
-Search for 'Checkstyle IDEA'
+1. `Settings > Plugins > Install Jetbrains plugins`
+2. Search for 'Checkstyle IDEA'
+3. Install and restart InteliJ
 
 https://plugins.jetbrains.com/plugin/1065-checkstyle-idea
