@@ -12,5 +12,6 @@ Copy it into your `config/codestyles` folder in your IntelliJ settings folder. U
 3. Install and restart InteliJ
 4. `Settings > Checkstyle`
 5. ➕ configuration file, browse to Coldab directory, and select `checkstyle.xml`
+6. Check 'Thread Checkstyle errors as warnings'
 
 https://plugins.jetbrains.com/plugin/1065-checkstyle-idea
