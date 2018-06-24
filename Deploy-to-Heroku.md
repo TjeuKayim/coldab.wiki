@@ -9,3 +9,7 @@ heroku auth:token
 HEROKU_API_KEY=(...)
 mvn heroku:deploy
 ```
+## Links
+https://devcenter.heroku.com/articles/deploying-spring-boot-apps-to-heroku
+
+https://github.com/TjeuKayim/coldab/pull/33
